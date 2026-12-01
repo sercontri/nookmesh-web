@@ -39,10 +39,7 @@ function transform(text, lang) {
     // Quita la línea de cambio de idioma (la web tiene su propio selector).
     .replace(/^(🇬🇧|🇪🇸)\s*\[[^\]]*\]\([^)]*\)\s*\n+/m, '');
   if (lang === 'es') {
-    t = t
-      .replace(/\.es\.md(#[^)\s]*)?\)/g, '.md$1)')
-      // Corrige la imagen de arquitectura que en el repo apunta a un archivo inexistente.
-      .replace(/architecture-overview\.png/g, 'architecture-overview.es.png');
+    t = t.replace(/\.es\.md(#[^)\s]*)?\)/g, '.md$1)');
   }
   t = t
     .replace(/\]\(INDEX\.md(#[^)\s]*)?\)/g, '](index.md$1)')
