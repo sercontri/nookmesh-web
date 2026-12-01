@@ -1,0 +1,10 @@
+{
+  "version.label": {"message": "Next"},
+  "sidebar.docs.category.Primeros pasos": {"message": "Getting started"},
+  "sidebar.docs.category.Arquitectura": {"message": "Architecture"},
+  "sidebar.docs.category.Configuración": {"message": "Configuration"},
+  "sidebar.docs.category.Integraciones": {"message": "Integrations"},
+  "sidebar.docs.category.API": {"message": "API"},
+  "sidebar.docs.category.Resolución de problemas": {"message": "Troubleshooting"},
+  "sidebar.docs.category.Hoja de ruta": {"message": "Roadmap"}
+}

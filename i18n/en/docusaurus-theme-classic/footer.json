@@ -1,0 +1,16 @@
+{
+  "link.title.Proyecto": {"message": "Project"},
+  "link.title.Código abierto": {"message": "Open source"},
+  "link.title.Apoyo": {"message": "Support"},
+  "link.item.label.Documentación": {"message": "Documentation"},
+  "link.item.label.Inicio rápido": {"message": "Quickstart"},
+  "link.item.label.Cambios": {"message": "Changelog"},
+  "link.item.label.Hoja de ruta": {"message": "Roadmap"},
+  "link.item.label.GitHub": {"message": "GitHub"},
+  "link.item.label.Política de seguridad": {"message": "Security policy"},
+  "link.item.label.Licencia AGPLv3": {"message": "AGPLv3 licence"},
+  "link.item.label.Informar de un error": {"message": "Report a bug"},
+  "link.item.label.GitHub Sponsors": {"message": "GitHub Sponsors"},
+  "link.item.label.Ko-fi": {"message": "Ko-fi"},
+  "link.item.label.Ecosistema NookThink": {"message": "NookThink ecosystem"}
+}

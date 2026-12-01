@@ -1,0 +1,16 @@
+# Dependencias (node_modules es un enlace a node_modules.nosync para que iCloud no lo sincronice)
+node_modules
+node_modules.nosync
+
+# Generado
+build
+.docusaurus
+.cache-loader
+
+# Documentación copiada desde el repo nookmesh (npm run sync-docs)
+/docs
+/i18n/en/docusaurus-plugin-content-docs/current/
+
+.DS_Store
+npm-debug.log*
+/src/generated
