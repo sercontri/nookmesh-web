@@ -128,11 +128,14 @@ const config = {
             items: [
               {label: 'GitHub Sponsors', href: 'https://github.com/sponsors/sercontri'},
               {label: 'Ko-fi', href: 'https://ko-fi.com/nookmesh'},
-              {label: 'Ecosistema NookThink', href: 'https://nookthink.com'},
+              {label: 'NookJunk', href: 'https://nookjunk.com'},
             ],
           },
         ],
-        copyright: `NookMesh · un proyecto de NookThink · ${new Date().getFullYear()}`,
+        copyright:
+          process.env.DOCUSAURUS_CURRENT_LOCALE === 'en'
+            ? `NookMesh · a NookJunk project · ${new Date().getFullYear()}`
+            : `NookMesh · un proyecto de NookJunk · ${new Date().getFullYear()}`,
       },
       prism: {
         theme: prismThemes.github,
