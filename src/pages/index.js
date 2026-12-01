@@ -1,6 +1,7 @@
 import React from 'react';
 import clsx from 'clsx';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import CodeBlock from '@theme/CodeBlock';
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -294,6 +295,11 @@ export default function Home() {
   ['como-funciona', 'casos', 'instalacion', 'hoja-de-ruta'].forEach((id) => brokenLinks.collectAnchor(id));
   return (
     <Layout title={t.meta.title} description={t.meta.description}>
+      {/* En la portada, la marca va primero: «NookMesh | descripción». */}
+      <Head>
+        <title>{`NookMesh | ${t.meta.title}`}</title>
+        <meta property="og:title" content={`NookMesh | ${t.meta.title}`} />
+      </Head>
       <main className={styles.page}>
         <Hero t={t.hero} />
         <Features t={t.features} />

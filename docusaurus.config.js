@@ -7,7 +7,8 @@ const GITHUB = 'https://github.com/sercontri/nookmesh';
 const config = {
   title: 'NookMesh',
   tagline: 'La conexión que mantiene al grupo en ruta',
-  favicon: 'favicon.ico',
+  // ?v=2 obliga a los navegadores a olvidar el favicon antiguo del dominio (Squarespace).
+  favicon: 'favicon.ico?v=2',
 
   url: 'https://nookmesh.com',
   baseUrl: '/',
@@ -33,8 +34,8 @@ const config = {
   },
 
   headTags: [
-    {tagName: 'link', attributes: {rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg'}},
-    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon-180.png'}},
+    {tagName: 'link', attributes: {rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg?v=2'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon-180.png?v=2'}},
     {tagName: 'link', attributes: {rel: 'manifest', href: '/site.webmanifest'}},
     {tagName: 'meta', attributes: {name: 'theme-color', content: '#01000A'}},
     {
