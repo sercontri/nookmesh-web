@@ -99,6 +99,7 @@ const config = {
           {to: '/#hoja-de-ruta', label: 'Hoja de ruta', position: 'left', activeBaseRegex: '^$'},
           {type: 'docSidebar', sidebarId: 'docs', label: 'Documentación', position: 'left'},
           {type: 'localeDropdown', position: 'right'},
+          {href: 'https://buymeacoffee.com/nookmesh', position: 'right', className: 'header-coffee-link', 'aria-label': 'Buy Me a Coffee'},
           {href: GITHUB, position: 'right', className: 'header-github-link', 'aria-label': 'GitHub'},
         ],
       },
@@ -127,7 +128,7 @@ const config = {
             title: 'Apoyo',
             items: [
               {label: 'GitHub Sponsors', href: 'https://github.com/sponsors/sercontri'},
-              {label: 'Ko-fi', href: 'https://ko-fi.com/nookmesh'},
+              {label: 'Buy Me a Coffee', href: 'https://buymeacoffee.com/nookmesh'},
               {label: 'NookJunk', href: 'https://nookjunk.com'},
             ],
           },
