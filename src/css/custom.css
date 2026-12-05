@@ -127,8 +127,23 @@ code { border: 1px solid var(--nm-border); }
   border-bottom: 1px solid var(--nm-border);
   box-shadow: none;
 }
+/* Con el menú de móvil abierto, el desenfoque recortaría el panel lateral (position: fixed). */
+.navbar.navbar-sidebar--show {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.navbar-sidebar { background-color: var(--nm-bg); }
 .navbar__logo { height: 1.6rem; margin-right: 1.25rem; }
 .navbar__link { font-weight: 600; font-size: 0.94rem; }
+.navbar__link, .navbar__logo + * { white-space: nowrap; }
+
+/* Escritorio estrecho (997–1279 px): Docusaurus aún no usa el menú de móvil y no cabe todo.
+   Se ocultan los enlaces a secciones de la portada (siguen en el menú de móvil y al hacer scroll)
+   y se estrecha el buscador. */
+@media (min-width: 997px) and (max-width: 1279px) {
+  .navbar__item.nav-ancla { display: none; }
+  .navbar .navbar__search-input { width: 9rem; }
+}
 
 .header-github-link::before {
   content: '';

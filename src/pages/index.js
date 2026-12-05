@@ -294,7 +294,7 @@ export default function Home() {
   const brokenLinks = useBrokenLinks();
   ['como-funciona', 'casos', 'instalacion', 'hoja-de-ruta'].forEach((id) => brokenLinks.collectAnchor(id));
   return (
-    <Layout title={t.meta.title} description={t.meta.description}>
+    <Layout description={t.meta.description}>
       {/* En la portada, la marca va primero: «NookMesh | descripción». */}
       <Head>
         <title>{`NookMesh | ${t.meta.title}`}</title>

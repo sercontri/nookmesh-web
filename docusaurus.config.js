@@ -94,9 +94,9 @@ const config = {
           height: 27,
         },
         items: [
-          {to: '/#como-funciona', label: 'Cómo funciona', position: 'left', activeBaseRegex: '^$'},
-          {to: '/#casos', label: 'Casos de uso', position: 'left', activeBaseRegex: '^$'},
-          {to: '/#hoja-de-ruta', label: 'Hoja de ruta', position: 'left', activeBaseRegex: '^$'},
+          {to: '/#como-funciona', label: 'Cómo funciona', position: 'left', activeBaseRegex: '^$', className: 'nav-ancla'},
+          {to: '/#casos', label: 'Casos de uso', position: 'left', activeBaseRegex: '^$', className: 'nav-ancla'},
+          {to: '/#hoja-de-ruta', label: 'Hoja de ruta', position: 'left', activeBaseRegex: '^$', className: 'nav-ancla'},
           {type: 'docSidebar', sidebarId: 'docs', label: 'Documentación', position: 'left'},
           {type: 'localeDropdown', position: 'right'},
           {href: 'https://buymeacoffee.com/nookmesh', position: 'right', className: 'header-coffee-link', 'aria-label': 'Buy Me a Coffee'},
