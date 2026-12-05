@@ -189,3 +189,28 @@ code { border: 1px solid var(--nm-border); }
   border: 1px solid var(--nm-border);
 }
 .pagination-nav__link { border-color: var(--nm-border); }
+
+/* ---------- Buscador: blanco con texto Penumbra (sin grises) ---------- */
+.navbar .navbar__search-input {
+  background-color: var(--nm-blanco);
+  color: var(--nm-penumbra);
+  border: 1px solid transparent;
+  font-weight: 500;
+  /* Lupa en Penumbra (sustituye a la gris de Infima) */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2301000A' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.6-3.6'/%3E%3C/svg%3E");
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+.navbar .navbar__search-input::placeholder { color: var(--nm-pizarra); opacity: 1; }
+.navbar .navbar__search-input:focus {
+  outline: none;
+  border-color: var(--nm-malla);
+  box-shadow: 0 0 0 3px rgba(14, 159, 138, .35);
+}
+html:not([data-theme='dark']) .navbar .navbar__search-input { border-color: var(--nm-cemento); }
+.navbar .navbar__search kbd {
+  background: var(--nm-escarcha);
+  color: var(--nm-penumbra);
+  border: 1px solid var(--nm-cemento);
+  box-shadow: none;
+  font-family: var(--nm-font-text);
+}
