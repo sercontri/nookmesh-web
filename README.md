@@ -1,6 +1,6 @@
 # nookmesh.com
 
-Web de [NookMesh](https://github.com/sercontri/nookmesh) hecha con Docusaurus 3 y publicada en GitHub Pages con dominio propio.
+Web de [NookMesh](https://github.com/sercontri/nookmesh) hecha con Docusaurus 3 y publicada en GitHub Pages en https://www.nookmesh.com (nookmesh.com redirige a www; DNS en Squarespace). El dominio se configura en *Settings → Pages* del repo; los archivos `CNAME` lo repiten.
 
 - **Portada**: `src/pages/index.js` (estructura) y `src/data/content.js` (textos en español e inglés).
 - **Estilos**: `src/css/custom.css` (identidad visual NookMesh v1.0) y `src/pages/index.module.css` (portada).

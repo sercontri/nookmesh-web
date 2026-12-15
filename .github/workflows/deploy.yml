@@ -1,4 +1,4 @@
-# Compila la web y la publica en GitHub Pages (nookmesh.com).
+# Compila la web y la publica en GitHub Pages (www.nookmesh.com).
 # Se ejecuta al subir cambios a main, a mano desde la pestaña Actions,
 # o cuando el repo nookmesh avisa de cambios en la documentación (repository_dispatch).
 name: Publicar web

@@ -10,7 +10,7 @@ const config = {
   // ?v=2 obliga a los navegadores a olvidar el favicon antiguo del dominio (Squarespace).
   favicon: 'favicon.ico?v=2',
 
-  url: 'https://nookmesh.com',
+  url: 'https://www.nookmesh.com',
   baseUrl: '/',
   trailingSlash: false,
 
@@ -129,7 +129,7 @@ const config = {
             items: [
               {label: 'GitHub Sponsors', href: 'https://github.com/sponsors/sercontri'},
               {label: 'Buy Me a Coffee', href: 'https://buymeacoffee.com/nookmesh'},
-              {label: 'NookJunk', href: 'https://nookjunk.com'},
+              {label: 'NookJunk', href: 'https://www.nookjunk.com'},
             ],
           },
         ],
