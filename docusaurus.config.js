@@ -33,6 +33,18 @@ const config = {
     },
   },
 
+  // Visitas anónimas con Umami (analytics.nookthink.com): sin cookies, sin guardar la IP, respeta «No rastrear».
+  // Umami sigue solo los cambios de página de Docusaurus (history API).
+  scripts: [
+    {
+      src: 'https://analytics.nookthink.com/cuenta.js',
+      async: true,
+      'data-website-id': 'eaabe4b6-4570-411c-b732-09856c03f1fc',
+      'data-domains': 'www.nookmesh.com',
+      'data-do-not-track': 'true',
+    },
+  ],
+
   headTags: [
     {tagName: 'link', attributes: {rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg?v=2'}},
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon-180.png?v=2'}},
@@ -58,7 +70,7 @@ const config = {
         },
         blog: false,
         theme: {customCss: './src/css/custom.css'},
-        sitemap: {changefreq: 'weekly'},
+        sitemap: {changefreq: 'weekly', ignorePatterns: ['/search', '/en/search']},
       }),
     ],
   ],
