@@ -33,11 +33,11 @@ const config = {
     },
   },
 
-  // Visitas anónimas con Umami (analytics.nookthink.com): sin cookies, sin guardar la IP, respeta «No rastrear».
+  // Visitas anónimas con Umami (analytics.nookjunk.com): sin cookies, sin guardar la IP, respeta «No rastrear».
   // Umami sigue solo los cambios de página de Docusaurus (history API).
   scripts: [
     {
-      src: 'https://analytics.nookthink.com/cuenta.js',
+      src: 'https://analytics.nookjunk.com/cuenta.js',
       async: true,
       'data-website-id': 'eaabe4b6-4570-411c-b732-09856c03f1fc',
       'data-domains': 'www.nookmesh.com',
