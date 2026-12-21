@@ -1,5 +1,5 @@
-// La página del buscador (docusaurus-search-local) pone su propio título sin la marca. Lo repetimos con la marca
-// delante: «NookMesh · Buscar en la documentación». El <Head> de después gana al de la página original.
+// La página del buscador (docusaurus-search-local) pone su propio título sin la marca. Lo repetimos como en el resto
+// de la web: «Buscar en la documentación - NookMesh». El <Head> de después gana al de la página original.
 import React from 'react';
 import Head from '@docusaurus/Head';
 import {useLocation} from '@docusaurus/router';
@@ -17,7 +17,7 @@ export default function SearchPageConMarca(props) {
     <>
       <SearchPage {...props} />
       <Head>
-        <title>{`${siteConfig.title} ${siteConfig.titleDelimiter} ${titulo}`}</title>
+        <title>{`${titulo} ${siteConfig.titleDelimiter} ${siteConfig.title}`}</title>
       </Head>
     </>
   );
