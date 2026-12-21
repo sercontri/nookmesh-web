@@ -7,6 +7,7 @@ const GITHUB = 'https://github.com/sercontri/nookmesh';
 const config = {
   title: 'NookMesh',
   tagline: 'La conexión que mantiene al grupo en ruta',
+  titleDelimiter: '·',
   // ?v=2 obliga a los navegadores a olvidar el favicon antiguo del dominio (Squarespace).
   favicon: 'favicon.ico?v=2',
 

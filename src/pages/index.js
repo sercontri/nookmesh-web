@@ -295,9 +295,9 @@ export default function Home() {
   ['como-funciona', 'casos', 'instalacion', 'hoja-de-ruta'].forEach((id) => brokenLinks.collectAnchor(id));
   return (
     <Layout description={t.meta.description}>
-      {/* En la portada, la marca va primero: «NookMesh | descripción». */}
+      {/* La marca siempre primero: «NookMesh · descripción» (como en todas las pestañas). */}
       <Head>
-        <title>{`NookMesh | ${t.meta.title}`}</title>
+        <title>{`NookMesh · ${t.meta.title}`}</title>
         <meta property="og:title" content={`NookMesh | ${t.meta.title}`} />
       </Head>
       <main className={styles.page}>
